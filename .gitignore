@@ -1,0 +1,10 @@
+.env
+data/price_history.json
+data/crawl_tracker.json
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+wp_browser/.state/
+products.csv.bak
